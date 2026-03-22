@@ -42,7 +42,7 @@
 # # Configure Gemini
 # # -------------------------------
 
-# genai.configure(api_key="AIzaSyBy2KLH06FHs9AQ4sGx72ctvC_17vLuTN4")
+# genai.configure(api_key="")
 # MODEL_NAME = "gemini-2.5-flash"
 
 # # -------------------------------
@@ -192,8 +192,8 @@ transform = transforms.Compose([
 # -------------------------------
 # Gemini Config
 # -------------------------------
-genai.configure(api_key="AIzaSyBy2KLH06FHs9AQ4sGx72ctvC_17vLuTN4")
-MODEL_NAME = "gemini-2.5-flash-lite"
+genai.configure(api_key="")
+MODEL_NAME = "gemini-2.5-flash"
 
 # -------------------------------
 # UI
